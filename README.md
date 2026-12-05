@@ -26,7 +26,7 @@ PROJECT OBJECTIVES
 
 PROJECT FILES
 
-1.  CSV Analysis File.csv Source dataset containing 38,576 loan records
+1.  raw data.csv Source dataset containing 38,576 loan records
     and 24 columns.
 
 2.  Sql Analysis.sql SQL queries for portfolio KPIs, loan status,
@@ -42,7 +42,7 @@ PROJECT FILES
     growth trends, credit-risk analysis, customer/loan-purpose analysis,
     geographic insights, and action plan.
 
-5.  Business Problems And Solutions.docx Business-focused problem
+5.  Business_Report.docx Business-focused problem
     statements, recommendations, and expected outcomes based on the
     analysis.
 
